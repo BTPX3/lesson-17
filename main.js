@@ -16,7 +16,9 @@ const counter = (function () {
   };
 })();
 console.log(counter());
-console.log(counter(11));
+console.log(counter());
+console.log(counter(100));
+console.log(counter());
 console.log(counter(0));
 console.log(counter());
 /*
