@@ -32,6 +32,8 @@ counter()      -> 1
 ```text
 counterFactory.value()       -> 0
 counterFactory.value(100)    -> 100
+counterFactory.value(undefined); // false
+counterFactory.value(); // 100 (стан не змінився)
 counterFactory.decrement()   -> 99
 counterFactory.value()       -> 99
 counterFactory.value("10")   -> false

@@ -31,7 +31,7 @@ const counterFactory = (function () {
   let count = 0;
   return {
     value: function (n) {
-      if (n === undefined) {
+      if (arguments.length === 0) {
         return count;
       }
       if (typeof n !== "number" || !Number.isFinite(n)) {
@@ -50,6 +50,8 @@ const counterFactory = (function () {
 
 console.log(counterFactory.value()); // 0
 console.log(counterFactory.value(100)); // 100
+console.log(counterFactory.value(undefined)); // false
+console.log(counterFactory.value()); // 100 (стан не змінився)
 counterFactory.decrement();
 console.log(counterFactory.value()); // 99
 console.log(counterFactory.value("10")); // false
